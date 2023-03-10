@@ -4,5 +4,5 @@ Le protocole MQTT fonctionne sur la couche TCP, le protocole MQTT sert principal
 __Comment il fonctionne ?__
 Ce protocole fonctionne sur le principe du Pub (Publish)/ Sub (Subscribe). Ce principe est définis par un appareil qui pourrait emmètre une information (un capteur de température, de CO2, d'humidité,..) et d'une personne qui a souscrit à une information (Ordinateur, Ordinateur portable, Téléphone mobile,..). Toute personne étant abonné à un topics peut recevoir l'information en fonction de leurs abonnements. Toutes personnes peut créer des abonnements et souscrire.
 
-__topics:__
+__Topics:__
 Les topics sont comme l'autoroute de l'information. On publie sur un topic. Le topic est calibré avec des "/" qui correspond à l'organisation de l'information. (exemple: Sensors/device1/temperature)
