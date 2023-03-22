@@ -1,4 +1,4 @@
-# Définition:
+# Définition
 Le protocole MQTT fonctionne sur la couche TCP, le protocole MQTT sert principalement pour la télémétrie (par exemple avec un capteur de température donc avec une Arduino). Mais également dans le smart things (dans notre cas la Raspberry). Mais aussi dans l'univers du mobile (comme par exemple Facebook qui doit mettre a jour les likes en temps réelles).
 
 # Comment il fonctionne ?
