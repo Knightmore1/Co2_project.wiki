@@ -1,4 +1,3 @@
-  __Si vous ne souhaitez pas utiliser le terminal fournis directement avec visual Studio vous pouvez vous connecter en série avec le logiciel "Putty"__  
 # Parametrage de Putty:  
 __1-Lancer Putty et selectionner "Sérial".__  
 ![Exemple6](https://user-images.githubusercontent.com/123626872/227471090-1b18cee1-3d9b-483a-b990-247266e38502.PNG)  
