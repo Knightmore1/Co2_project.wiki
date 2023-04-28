@@ -36,7 +36,12 @@ _Au premier lancement, vous n'aurez pas la machine virtuelle comme sur l'image._
 
 
 * 2 Cliquez sur le bouton nouvelle pour commencer la configuration de la machine virtuelle :
-  ![image](https://user-images.githubusercontent.com/123626866/235094592-7a88af73-0b6c-408f-8eca-f67fa15693b5.png)
+  ![image](https://user-images.githubusercontent.com/123626866/235094592-7a88af73-0b6c-408f-8eca-f67fa15693b5.png)  
+
+* 3 Sur cette fenêtre, choisissez un nom à donner à la Machine, son emplacement et le système d'exploitation (ici Linux, Ubuntu 64 bits)
+  ![image](https://user-images.githubusercontent.com/123626866/235096175-479c796e-2061-4fc2-932a-e3e6c28b732e.png)
+
+
 
 
 
