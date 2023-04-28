@@ -10,7 +10,7 @@ Bien vérifier le système d'exploitation que l'on utilise !!!
 ![image](https://user-images.githubusercontent.com/123626866/235083311-289f571e-f5cf-47a7-9e50-7eb97c6a54e1.png)
 
 * 3 Ceci devrait apparaitre à l'écran : Cliquez sur Oui 
-![image](https://user-images.githubusercontent.com/123626866/235084839-3680e670-7e6e-41b8-b62e-05a2580b4602.png)
+![image](https://user-images.githubusercontent.com/123626866/235086844-30db57cb-e6d9-484d-8497-2de0a12669b2.png)
 
 * 4 Le programme d'installation sera lancé. Cliquez sur suivant et acceptez les termes du contrat de licence.
 
