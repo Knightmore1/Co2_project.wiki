@@ -47,6 +47,12 @@ _Au premier lancement, vous n'aurez pas la machine virtuelle comme sur l'image._
 * 5 Ici on vous demande de créer un disque virtuel pour le système. Choisissez l'option 2, puis cliquez sur créer  
   ![image](https://user-images.githubusercontent.com/123626866/235097682-17164864-67b2-4dc6-aa52-cd586911bcb9.png)
 
+* 6 Cliquez sur suivant puis taille  fixe et vous mettez 30 Go (recommandé).
+  ![image](https://user-images.githubusercontent.com/123626866/235099233-e8cf73d2-151c-48d8-afcc-2accca470e30.png)
+
+* 7 Enfin cliquez sur le bouton créer.
+
+
  
 
 
