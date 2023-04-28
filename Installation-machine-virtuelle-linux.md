@@ -2,6 +2,8 @@
    
 * 1 Télécharger l'application VirtualBox crée par ORACLE, disponible ici -> https://www.virtualbox.org/wiki/Downloads
 
+Bien vérifier le système d'exploitation que l'on utilise !!!
+
 ![image](https://user-images.githubusercontent.com/123626866/235082748-5563cc12-4ebf-4a51-9ca2-c1da7c904622.png)
 
 
