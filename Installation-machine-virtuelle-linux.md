@@ -44,7 +44,7 @@ _Au premier lancement, vous n'aurez pas la machine virtuelle comme sur l'image._
 * 4 Choisissez la mémoire vive à allouer à la machine (2048mo est recommandé)
   ![image](https://user-images.githubusercontent.com/123626866/235096821-ccddbc8e-248c-4587-bd23-234be89e742d.png)
 
-* 5 Ici on vous demande de créer un disque virtuel pour le système. Choisissez l'option 2 
+* 5 Ici on vous demande de créer un disque virtuel pour le système. Choisissez l'option 2, puis cliquez sur créer  
   ![image](https://user-images.githubusercontent.com/123626866/235097682-17164864-67b2-4dc6-aa52-cd586911bcb9.png)
 
  
