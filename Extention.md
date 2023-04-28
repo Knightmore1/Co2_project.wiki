@@ -15,5 +15,5 @@
 ![Wiki3](https://user-images.githubusercontent.com/123626872/235084219-e50edbfe-2b5b-40b7-9dfb-df20382ee80e.PNG)  
 `4. Sélectionner "Installer".`  
 ![Wiki4](https://user-images.githubusercontent.com/123626872/235085236-6ea9511e-dad2-42fc-8ff9-8765abac6c76.PNG)  
-`5. Recharger Visual Studio Code et sélectionner l'icône de PlatformIO pour arriver sur cette fenêtre (la fenêtre s'ouvre automatiquement la première fois mais pour arriver à cette fenêtre il faut normalement sélectionner "Open").`  
+`5. Recharger Visual Studio Code et sélectionner l'icône de PlatformIO pour arriver sur cette fenêtre (la fenêtre s'ouvre automatiquement la première fois que vous ouvrez platformIO mais pour arriver à cette fenêtre il faut normalement sélectionner "Open").`  
 ![Wiki5](https://user-images.githubusercontent.com/123626872/235086958-75d90e0a-4883-41d6-af3c-0bd6baad7fca.PNG)  
