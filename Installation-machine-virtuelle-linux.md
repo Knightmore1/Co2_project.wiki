@@ -16,7 +16,7 @@ Bien vérifier le système d'exploitation que l'on utilise !!!
 
 * 5 Dans la fenêtre suivante,vous pouvez personnaliser votre installation: Modifier l'emplacement d'installation, choisir les fonctionnalités à installer...
 
-![image](https://user-images.githubusercontent.com/123626866/235086395-eecac6da-3211-4cbc-9456-9b72946a0141.png)
+![image](https://user-images.githubusercontent.com/123626866/235086395-eecac6da-3211-4cbc-9456-9b72946a0141.png)  
 Une fois fait, cliquez sur suivant puis installer.
 
 * 6 L'installation est en cours  
