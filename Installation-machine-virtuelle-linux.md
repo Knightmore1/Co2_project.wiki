@@ -78,7 +78,9 @@ Cliquez sur ajouter et chercher le disque que vous avez téléchargé.
 * 13 Configurez comme vous souhaitez la langue, le clavier, l'installation des applications
 A un moment, il demandera si vous voulez supprimer le contenu du disque et installer ubuntu, vous faites oui.
 
-* 14 Après l'installation, redemarrez la VM.
+* 14 Après l'installation, redémarrez la VM.
+
+Machine Virtuelle Installée et operationnelle.
 
 
 
