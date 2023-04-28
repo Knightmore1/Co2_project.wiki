@@ -1,4 +1,6 @@
 # Comment installer une machine virtuelle Linux 
+
+## Installer l'utilitaire nécessaire pour créer une machine virtuelle
    
 * 1 Télécharger l'application VirtualBox crée par ORACLE, disponible ici -> https://www.virtualbox.org/wiki/Downloads
 
