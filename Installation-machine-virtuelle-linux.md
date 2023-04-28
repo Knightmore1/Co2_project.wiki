@@ -52,8 +52,11 @@ _Au premier lancement, vous n'aurez pas la machine virtuelle comme sur l'image._
 
 * 7 Enfin cliquez sur le bouton créer.
 
-_ceci devrait apparaitre_  
-![image](https://user-images.githubusercontent.com/123626866/235099537-934fa419-9433-44b6-919e-51ab5038b7a8.png)
+Un chargement devrait apparaitre.
+Une fois le chargement fini, vous pourrez voir votre VM (machine virtuelle) sur le menu de VirtualBox  
+
+  ![image](https://user-images.githubusercontent.com/123626866/235099991-01caca72-cf8e-4469-9478-1f879753364b.png)
+
 
 
 
