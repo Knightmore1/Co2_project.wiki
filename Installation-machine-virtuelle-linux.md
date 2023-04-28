@@ -9,5 +9,9 @@ Bien vérifier le système d'exploitation que l'on utilise !!!
 * 2 Une fois le téléchargement terminé, cliquez sur l’exécutable:
 ![image](https://user-images.githubusercontent.com/123626866/235083311-289f571e-f5cf-47a7-9e50-7eb97c6a54e1.png)
 
+* 3 Ceci devrait apparaitre : 
+![image](https://user-images.githubusercontent.com/123626866/235084839-3680e670-7e6e-41b8-b62e-05a2580b4602.png)
+Cliquez sur Oui 
+
 
 
