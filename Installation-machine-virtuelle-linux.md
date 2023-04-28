@@ -6,23 +6,23 @@
 
 Bien vérifier le système d'exploitation que l'on utilise !!!
 
-![image](https://user-images.githubusercontent.com/123626866/235082748-5563cc12-4ebf-4a51-9ca2-c1da7c904622.png)
+  ![image](https://user-images.githubusercontent.com/123626866/235082748-5563cc12-4ebf-4a51-9ca2-c1da7c904622.png)
 
 * 2 Une fois le téléchargement terminé, cliquez sur l’exécutable:
-![image](https://user-images.githubusercontent.com/123626866/235083311-289f571e-f5cf-47a7-9e50-7eb97c6a54e1.png)
+  ![image](https://user-images.githubusercontent.com/123626866/235083311-289f571e-f5cf-47a7-9e50-7eb97c6a54e1.png)
 
 * 3 Ceci devrait apparaitre à l'écran : Cliquez sur Oui 
-![image](https://user-images.githubusercontent.com/123626866/235086844-30db57cb-e6d9-484d-8497-2de0a12669b2.png)
+  ![image](https://user-images.githubusercontent.com/123626866/235086844-30db57cb-e6d9-484d-8497-2de0a12669b2.png)
 
 * 4 Le programme d'installation sera lancé. Cliquez sur suivant et acceptez les termes du contrat de licence.
 
 * 5 Dans la fenêtre suivante,vous pouvez personnaliser votre installation: Modifier l'emplacement d'installation, choisir les fonctionnalités à installer...
 
-![image](https://user-images.githubusercontent.com/123626866/235086395-eecac6da-3211-4cbc-9456-9b72946a0141.png)  
+  ![image](https://user-images.githubusercontent.com/123626866/235086395-eecac6da-3211-4cbc-9456-9b72946a0141.png)  
 Une fois fait, cliquez sur suivant puis installer.
 
 * 6 L'installation est en cours  
-![image](https://user-images.githubusercontent.com/123626866/235087682-c3e3189a-46fd-4b74-bdf5-2c833d3edc38.png)
+  ![image](https://user-images.githubusercontent.com/123626866/235087682-c3e3189a-46fd-4b74-bdf5-2c833d3edc38.png)
 
  &nbsp;
  &nbsp;
@@ -30,9 +30,14 @@ Une fois fait, cliquez sur suivant puis installer.
 ## Création de la machine virtuelle
 
 * 1 Ouvrir l'application VirualBox : Ceci devrait apparaitre à l'écran :
-![image](https://user-images.githubusercontent.com/123626866/235093398-81fdc59d-2cae-4f39-923b-39183c9a691e.png)
+  ![image](https://user-images.githubusercontent.com/123626866/235093398-81fdc59d-2cae-4f39-923b-39183c9a691e.png)
 
 _Au premier lancement, vous n'aurez pas la machine virtuelle comme sur l'image._
+
+
+* 2 Cliquez sur le bouton nouvelle pour commencer la configuration de la machine virtuelle :
+  ![image](https://user-images.githubusercontent.com/123626866/235094592-7a88af73-0b6c-408f-8eca-f67fa15693b5.png)
+
 
 
 
