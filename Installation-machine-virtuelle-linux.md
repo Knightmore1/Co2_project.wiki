@@ -24,6 +24,8 @@ Une fois fait, cliquez sur suivant puis installer.
 * 6 L'installation est en cours  
 ![image](https://user-images.githubusercontent.com/123626866/235087682-c3e3189a-46fd-4b74-bdf5-2c833d3edc38.png)
 
+ &nbsp;
+ &nbsp;
 
 ## Création de la machine virtuelle
 
