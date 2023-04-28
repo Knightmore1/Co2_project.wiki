@@ -41,6 +41,10 @@ _Au premier lancement, vous n'aurez pas la machine virtuelle comme sur l'image._
 * 3 Sur cette fenêtre, choisissez un nom à donner à la Machine, son emplacement et le système d'exploitation (ici Linux, Ubuntu 64 bits)
   ![image](https://user-images.githubusercontent.com/123626866/235096175-479c796e-2061-4fc2-932a-e3e6c28b732e.png)
 
+* 4 Choisissez la mémoire vive à allouer à la machine (2048mo est recommandé)
+  ![image](https://user-images.githubusercontent.com/123626866/235096821-ccddbc8e-248c-4587-bd23-234be89e742d.png)
+
+
 
 
 
