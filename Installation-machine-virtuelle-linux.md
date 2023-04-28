@@ -6,4 +6,8 @@ Bien vérifier le système d'exploitation que l'on utilise !!!
 
 ![image](https://user-images.githubusercontent.com/123626866/235082748-5563cc12-4ebf-4a51-9ca2-c1da7c904622.png)
 
+Une fois le téléchargement terminé, cliquez sur l’exécutable:
+![image](https://user-images.githubusercontent.com/123626866/235083311-289f571e-f5cf-47a7-9e50-7eb97c6a54e1.png)
+
+
 
