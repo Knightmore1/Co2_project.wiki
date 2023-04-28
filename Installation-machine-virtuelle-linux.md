@@ -57,6 +57,17 @@ Une fois le chargement fini, vous pourrez voir votre VM (machine virtuelle) sur 
 
   ![image](https://user-images.githubusercontent.com/123626866/235099991-01caca72-cf8e-4469-9478-1f879753364b.png)
 
+* 8 Lancez votre VM en double-cliquant dessus
+
+* 9 Ceci devrait apparaitre à l'écran :   
+
+  ![image](https://user-images.githubusercontent.com/123626866/235100554-ed4c04e7-2d05-4095-9c23-1665b0a4d615.png)  
+Cela indique que vous devait choisir un disque sur lequel le système d'exploitation de la VM est installé.
+Vous pouvez en télécharger un ici -> https://www.ubuntu-fr.org/download/
+
+
+
+
 
 
 
