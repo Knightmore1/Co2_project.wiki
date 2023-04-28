@@ -65,6 +65,13 @@ Une fois le chargement fini, vous pourrez voir votre VM (machine virtuelle) sur 
 Cela indique que vous devait choisir un disque sur lequel le système d'exploitation de la VM est installé.
 Vous pouvez en télécharger un ici -> https://www.ubuntu-fr.org/download/
 
+* 10 Une fois télécharger, Appuyez sur le petit dossier 
+ceci devrait apparaitre   
+![image](https://user-images.githubusercontent.com/123626866/235103628-947ece77-a0b1-4db3-9ae9-8cdcc292529b.png)  
+
+Cliquez sur ajouter et chercher le disque que vous avez télecharger
+
+
 
 
 
