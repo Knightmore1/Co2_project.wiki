@@ -19,7 +19,7 @@ Bien vérifier le système d'exploitation que l'on utilise !!!
 ![image](https://user-images.githubusercontent.com/123626866/235086395-eecac6da-3211-4cbc-9456-9b72946a0141.png)
 Une fois fait, cliquez sur suivant puis installer.
 
-* 6 L'installation est en cours 
+* 6 L'installation est en cours  
 ![image](https://user-images.githubusercontent.com/123626866/235087682-c3e3189a-46fd-4b74-bdf5-2c833d3edc38.png)
 
 
