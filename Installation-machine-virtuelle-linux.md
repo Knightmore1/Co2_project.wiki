@@ -52,7 +52,7 @@ _Au premier lancement, vous n'aurez pas la machine virtuelle comme sur l'image._
 
 * 7 Enfin cliquez sur le bouton créer.
 
-_ceci devrait apparaitre_
+_ceci devrait apparaitre_  
 ![image](https://user-images.githubusercontent.com/123626866/235099537-934fa419-9433-44b6-919e-51ab5038b7a8.png)
 
 
