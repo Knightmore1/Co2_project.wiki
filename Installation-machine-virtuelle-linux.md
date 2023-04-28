@@ -25,6 +25,15 @@ Une fois fait, cliquez sur suivant puis installer.
 ![image](https://user-images.githubusercontent.com/123626866/235087682-c3e3189a-46fd-4b74-bdf5-2c833d3edc38.png)
 
 
+## Création de la machine virtuelle
+
+* 1 Ouvrir l'application VirualBox: Ceci devrait apparaitre à l'écran
+![image](https://user-images.githubusercontent.com/123626866/235093398-81fdc59d-2cae-4f39-923b-39183c9a691e.png)
+
+_Au premier lancement, vous n'aurez pas la machine virtuelle comme sur l'image._
+
+
+
 
  
 
