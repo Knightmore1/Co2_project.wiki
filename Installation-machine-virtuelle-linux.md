@@ -12,6 +12,13 @@ Bien vérifier le système d'exploitation que l'on utilise !!!
 * 3 Ceci devrait apparaitre à l'écran : Cliquez sur Oui 
 ![image](https://user-images.githubusercontent.com/123626866/235084839-3680e670-7e6e-41b8-b62e-05a2580b4602.png)
 
+* 4 Le programme d'installation sera lancé. Cliquez sur suivant et acceptez les termes du contrat de licence.
+
+* 5 Dans la fenêtre suivante,vous pouvez personnaliser votre installation: Modifier l'emplacement d'installation, choisir les fonctionnalités à installer...
+
+![image](https://user-images.githubusercontent.com/123626866/235086395-eecac6da-3211-4cbc-9456-9b72946a0141.png)
+ 
+
 
 
 
