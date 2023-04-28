@@ -69,7 +69,14 @@ Vous pouvez en télécharger un ici -> https://www.ubuntu-fr.org/download/
 ceci devrait apparaitre   
 ![image](https://user-images.githubusercontent.com/123626866/235103628-947ece77-a0b1-4db3-9ae9-8cdcc292529b.png)  
 
-Cliquez sur ajouter et chercher le disque que vous avez télecharger
+Cliquez sur ajouter et chercher le disque que vous avez téléchargé.
+
+* 11 Ensuite faites Choisir.
+
+* 12 Puis démarrez votre VM.
+
+* 13 Configurez comme vous souhaitez la langue, le clavier, l'installation des applications
+A un moment, il demandera si vous voulez supprimer le contenu du disque et installer ubuntu, vous faites oui.
 
 
 
