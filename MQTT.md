@@ -8,4 +8,4 @@ Ce protocole fonctionne sur le principe du Pub (Publish)/ Sub (Subscribe). Ce pr
 Les topics sont comme l'autoroute de l'information. On publie sur un topic. Le topic est calibré avec des "/" qui correspond à l'organisation de l'information. (exemple: Sensors/device1/temperature)
 
 ## Pourquoi l'utiliser ?
-Il est le plus utiliser pour les IOT 
+Il est le plus utiliser pour les IOT. MQTT est une excellente solution pour assurer la communication entre appareils et son adoption devrait être de plus en plus large à l’avenir. Dans le cadre d’un logiciel écrit en langage C, il simplifie beaucoup la gestion du réseau, notamment les cas de connexion/reconnexion.
