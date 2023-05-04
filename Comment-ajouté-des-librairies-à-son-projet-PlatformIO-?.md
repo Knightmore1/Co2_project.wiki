@@ -1,1 +1,0 @@
-Dans le cadre de notre projet CO2MON, les libraires sont déjà installé dans le plaformIO.ini (qui est dans le fichier 
