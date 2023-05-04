@@ -1,4 +1,4 @@
-## Qu'es ce qu'une librairie ?
+# Qu'es ce qu'une librairie ?  
 **Dans le domaine de la programmation, une librairie désigne un entrepôt de code pré-construit utilisable par un public de programmeurs. Ces librairies ont pour but de faciliter le processus de programmation et d'accélérer le développement.**  
 ---  
 ## Comment fonctionne les librairies ?  
@@ -17,7 +17,4 @@
 -`FastLED`  
 -`PubSubClient`**  
 
-**3.Si ce n'est pas le cas, il faut les installés en cliquant sur `Régistry`. Puis recopier le nom de ces librairies dans la barre de recherche. Une fois fait il faut cliquer sur installé.**  
-
-
-
+**3.Si ce n'est pas le cas, il faut les installés en cliquant sur `Régistry`. Puis recopier le nom de ces librairies dans la barre de recherche. Une fois fait il faut cliquer sur installé.**
