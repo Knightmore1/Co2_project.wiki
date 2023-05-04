@@ -7,12 +7,16 @@
 ![Wiki6](https://user-images.githubusercontent.com/123626872/236147855-1cd7f558-5215-40bd-ba23-992a2a347d18.PNG)
 
 ## Comment ajouté des librairies à son projet PlatformIO ?  
+**Dans notre cas, nous allons prendre l'exemple du projet CO2MON:**  
 **1. Sélectionner l'onglet `Librairies` dans [PlatformIO](https://github.com/Knightmore1/Co2_project/wiki/Extention) (soit en passant par le `Home` ou directement dans le `QUICK ACCESS`.**
 ![Wiki7](https://user-images.githubusercontent.com/123626872/236146447-59636f09-8b2e-4b14-b0e5-0847bdfe7681.PNG)
 
-**2. Chercher les librairies grâce a la barre de recherche:  
+**2.Vérifiés si les librairies suivante sont bien installé:  
 -`DHT sensor library for ESPx`  
 -`ESP8266 and ESP32 OLED driver for SSD1306 displays`  
 -`FastLED`  
 -`PubSubClient`**
+
+**3. Chercher les librairies grâce a la barre de recherche**
+
 
