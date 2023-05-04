@@ -12,9 +12,9 @@
 ![Wiki7](https://user-images.githubusercontent.com/123626872/236146447-59636f09-8b2e-4b14-b0e5-0847bdfe7681.PNG)
 
 **2.Vérifiés si les librairies sont bien installé, pour le vérifier il faut sélectionner `Installed` et regarder sur le bon projet combien de librairie il y a et sont-elles les suivantes :  
--`DHT sensor library for ESPx`  
--`ESP8266 and ESP32 OLED driver for SSD1306 displays`  
--`FastLED`  
--`PubSubClient`**  
+-`DHT sensor library for ESPx` (Bibliothèque Arduino ESP pour les capteurs de température et d'humidité DHT11, DHT22, etc).  
+-`ESP8266 and ESP32 OLED driver for SSD1306 displays`(Pilote d'affichage I2C pour les écrans OLED SSD1306 connectés à ESP8266, ESP32, Mbed-OS).  
+-`FastLED` (FastLED est une bibliothèque permettant de programmer des bandes de leds RGB adressables agissant à la fois comme un pilote et comme une bibliothèque pour la gestion des couleurs).  
+-`PubSubClient` (Une bibliothèque client pour la messagerie [MQTT](https://github.com/Knightmore1/Co2_project/blob/MQTT/README.md)).**  
 
 **3.Si ce n'est pas le cas, il faut les installés en cliquant sur `Régistry`. Puis recopier le nom de ces librairies dans la barre de recherche. Une fois fait il faut cliquer sur installé.**
