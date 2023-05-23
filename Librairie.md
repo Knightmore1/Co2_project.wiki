@@ -1,12 +1,12 @@
-# Qu'es ce qu'une librairie ?  
+# Qu'est ce qu'une librairie ?  
 **Dans le domaine de la programmation, une librairie désigne un entrepôt de code pré-construit utilisable par un public de programmeurs. Ces librairies ont pour but de faciliter le processus de programmation et d'accélérer le développement.**  
 ---  
-## Comment fonctionne les librairies ?  
-**Une librairie doit être intégrée dans votre code pour ensuite utiliser ses fonctions. Il suffit souvent de taper une ligne de commande propre à chaque langage pour appeler la librairie dans votre code. Dans le cadre de notre projet CO2MON, dans le dossier `ThreadAlertv2` les libraires ont été installé dans l'onglet `Librairies` de [platformIO](https://github.com/Knightmore1/Co2_project/wiki/Extention). Quand un programme est compiler avant d'être mis sur la carte ESP32 le programme va consulter le fichier `platformio.ini` et va regarder si les librairies sont installés, sinon il va les installés.**  
+## Comment fonctionnent les librairies ?  
+**Une librairie doit être intégrée dans votre code pour ensuite utiliser ses fonctions. Il suffit souvent de taper une ligne de commande propre à chaque langage pour appeler la librairie dans votre code. Dans le cadre de notre projet CO2MON, dans le dossier `ThreadAlertv2` les libraires ont été installés dans l'onglet `Librairies` de [platformIO](https://github.com/Knightmore1/Co2_project/wiki/Extention). Quand un programme est compilé avant d'être mis sur la carte ESP32 le programme va consulter le fichier `platformio.ini` et va regarder si les librairies sont installées, sinon il va les installer.**  
 ![Wiki8](https://user-images.githubusercontent.com/123626872/236147827-799015cf-c359-40ea-a89c-9cc963e6819a.PNG)
 ![Wiki6](https://user-images.githubusercontent.com/123626872/236147855-1cd7f558-5215-40bd-ba23-992a2a347d18.PNG)
 
-## Comment ajouté des librairies à son projet PlatformIO ?  
+## Comment ajouter des librairies à son projet PlatformIO ?  
 **Dans notre cas, nous allons prendre l'exemple du projet CO2MON:**  
 **1. Sélectionner l'onglet `Librairies` dans [PlatformIO](https://github.com/Knightmore1/Co2_project/wiki/Extention) (soit en passant par le `Home` ou directement dans le `QUICK ACCESS`.**
 ![Wiki7](https://user-images.githubusercontent.com/123626872/236146447-59636f09-8b2e-4b14-b0e5-0847bdfe7681.PNG)
