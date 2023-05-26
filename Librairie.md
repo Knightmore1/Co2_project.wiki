@@ -18,7 +18,7 @@
 -`PubSubClient` (Une bibliothèque client pour la messagerie [MQTT](https://github.com/Knightmore1/Co2_project/blob/MQTT/README.md)).**  
 ![Wiki9PNG](https://user-images.githubusercontent.com/123626872/236220479-4cb61932-5f7d-4d50-8614-4bd3c2b9b03e.PNG)  
 
-**3. Si ce n'est pas le cas, il faut les installer en cliquant sur `Régistry`. Puis recopier le nom de ces librairies dans la barre de recherche. Une fois l'action fait il faut cliquer sur `Add to Project`.**  
+**3. Si ce n'est pas le cas, il faut les installer en cliquant sur `Régistry`. Puis recopier le nom de ces librairies dans la barre de recherche. Une fois l'action faite il faut cliquer sur `Add to Project`.**  
 ![Wiki10](https://user-images.githubusercontent.com/123626872/236220967-76e1b4a4-9cae-49e3-b043-3d2b82c11cad.PNG)  
 ![Wiki 12](https://user-images.githubusercontent.com/123626872/236222566-367028fa-ab70-4ac4-b72d-1ad5378591e9.PNG)  
 
